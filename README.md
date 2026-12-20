@@ -55,6 +55,8 @@ Collection of kernels written in Triton language (didn't seem to be a lot till n
 ## Quantization
 [Quantization kernels by bitsandbytes](https://github.com/bitsandbytes-foundation/bitsandbytes/tree/main/bitsandbytes/triton)
 
+[ZipSR-AdamW: Masterless BF16 + 4-bit Stochastic-Rounded AdamW Triton v3 Kernels (CUDA & ROCm)](https://github.com/a2o-labs/zipsr-adamw)
+
 ## Special operations
 [EquiTriton for equivariant NN by IntelLabs](https://github.com/IntelLabs/EquiTriton)
 
